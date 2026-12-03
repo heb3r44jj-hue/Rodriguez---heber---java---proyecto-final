@@ -1,35 +1,29 @@
 package model;
 
 public enum Dificultad {
-    FACIL("Facil", 165.0, 190.0 , 2.3),
-    NORMAL("Normal", 135.0, 240.0, 1.9),
-    DIFICIL("Dificil", 110.0, 300.0, 1.55);
+    FACIL("Facil", 190, 2.4),
+    NORMAL("Normal", 160, 3.0),
+    DIFICIL("Dificil", 130, 3.8);
 
-    private final String etiqueta;
-    private final double espacioOyo;
-    private final double velocidadHorizontal;
-    private final double intervaloGeneracion;
+    private String nombre;
+    private int hueco;
+    private double velocidad;
 
-    Dificultad(String etiqueta, double espacioOyo, double velocidadHorizontal, double intervaloGeneracion) {
-        this.etiqueta = etiqueta;
-        this.espacioOyo = espacioOyo;
-        this.velocidadHorizontal = velocidadHorizontal;
-        this.intervaloGeneracion = intervaloGeneracion;
+    Dificultad(String nombre, int hueco, double velocidad) {
+        this.nombre = nombre;
+        this.hueco = hueco;
+        this.velocidad = velocidad;
     }
 
-    public String getEtiqueta() {
-        return etiqueta;
+    public String getNombre() {
+        return nombre;
     }
 
-    public double getEspacioOyo() {
-        return espacioOyo;
+    public int getHueco() {
+        return hueco;
     }
 
-    public double getVelocidadHorizontal() {
-        return velocidadHorizontal;
-    }
-
-    public double getIntervaloGeneracion() {
-        return intervaloGeneracion;
+    public double getVelocidad() {
+        return velocidad;
     }
 }
