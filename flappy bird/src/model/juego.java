@@ -3,7 +3,7 @@ package model;
 import java.util.ArrayList;
 import java.util.Random;
 
-public class juego {
+public class Juego {
 
     public static final int ANCHO = 400;
     public static final int ALTO = 600;
@@ -20,18 +20,19 @@ public class juego {
     private GestorPuntajes gestor;
     private Random azar;
     private int puntaje;
+    private Personaje personaje;
     private int mejorAnterior;
     private boolean iniciado;
     private boolean terminado;
     private boolean nuevoRecord;
     private String mensajeArchivo;
     
-    public juego() {
+    public Juego() {
         gestor = new GestorPuntajes();
         azar = new Random();
         tuberias = new ArrayList<Tuberia>();
-        dificultad = Dificultad.FACIL;
-        mejorAnterior = gestor.getMejorPuntaje(dificultad);
+        dificultad = Dificultad.NORMAL;
+        personaje = Personaje.values()[0];
         cargarPuntajes();
         nuevaPartida(dificultad);
     }
@@ -183,6 +184,14 @@ public class juego {
 
     public ArrayList<Tuberia> getTuberias() {
         return tuberias;
+    }
+    
+    public Personaje getPersonaje() {
+        return personaje;
+    }
+
+    public void setPersonaje(Personaje personaje) {
+        this.personaje = personaje;
     }
 
     public Dificultad getDificultad() {

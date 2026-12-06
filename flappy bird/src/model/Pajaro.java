@@ -8,7 +8,7 @@ public class Pajaro extends Entidad {
     private double velocidadY;
 
     public Pajaro(double x, double y){
-        super(x,y, 32, 22);
+        super(x, y, 30, 26);
         this.velocidadY = 0;
     }
 
