@@ -113,5 +113,8 @@ public class GestorPuntajes {
         }
     }
 
+    public ArrayList<Puntaje> getTop(Dificultad dificultad) {
+    return tabla.get(dificultad);
+    }
 
 }

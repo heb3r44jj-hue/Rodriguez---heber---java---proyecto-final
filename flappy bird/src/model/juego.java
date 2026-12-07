@@ -33,6 +33,7 @@ public class Juego {
         tuberias = new ArrayList<Tuberia>();
         dificultad = Dificultad.NORMAL;
         personaje = Personaje.values()[0];
+        mensajeArchivo = "";
         cargarPuntajes();
         nuevaPartida(dificultad);
     }
@@ -108,7 +109,7 @@ public class Juego {
         }
         for (int i = 0; i < tuberias.size(); i++) {
             Tuberia tuberia = tuberias.get(i);
-            if (pajaro.colisionaCon(tuberia)) {
+            if (tuberia.colisionaCon(pajaro)) {
                 terminar();
                 return;
             }
@@ -166,6 +167,10 @@ public class Juego {
 
     public int getMejor(Dificultad dificultad) {
         return gestor.getMejorPuntaje(dificultad);
+    }
+
+    public ArrayList<Puntaje> getTop(Dificultad d) {
+    return gestor.getTop(d);
     }
 
     public String getMensajeArchivo() {

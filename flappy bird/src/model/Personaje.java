@@ -1,10 +1,9 @@
 package model;
 
 public enum Personaje {
-    AMARILLO("Amarillo", "Raul"),
-    MORADO("Morado", "Pedro"),
-    AZUL("Azul", "Jose");
-
+    RAUL("Raul", "bird_a"),
+    PEDRO("Pedro", "bird_b"),
+    JOSE("Jose", "bird_c");
     private String nombre;
     private String prefijo;
 

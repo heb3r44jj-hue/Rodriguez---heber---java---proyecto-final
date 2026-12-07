@@ -1,9 +1,9 @@
 package model;
 
 public enum Dificultad {
-    FACIL("Facil", 190, 2.4),
-    NORMAL("Normal", 160, 3.0),
-    DIFICIL("Dificil", 130, 3.8);
+   FACIL("Facil", 200, 2.2),
+   NORMAL("Normal", 155, 3.3),
+   DIFICIL("Dificil", 130, 3.8);
 
     private String nombre;
     private int hueco;
